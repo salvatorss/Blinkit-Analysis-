@@ -78,6 +78,8 @@ To visualize and analyze Blinkit’s sales data to understand:
 <img width="1912" height="976" alt="Screenshot 2025-10-31 180949" src="https://github.com/user-attachments/assets/76c0952d-7bdd-4c8c-b7cf-d96493114819" />
 
 ---
+## Drive-data
+https://drive.google.com/drive/folders/1MaQDdhM75s96-z52XdR8Jtt8nutlYkEq?usp=sharing
 
 ## 👨‍💻 Created By
 
