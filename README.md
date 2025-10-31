@@ -1,7 +1,5 @@
 # 🟡 Blinkit Analysis Dashboard – Power BI
 
-![Blinkit Dashboard Screenshot](./Screenshot%202025-10-31%20180949.png)
-
 ## 📊 Project Overview
 
 This **Blinkit Sales Dashboard** provides a comprehensive analysis of Blinkit’s sales performance across various outlets, item types, and locations.  
@@ -77,8 +75,7 @@ To visualize and analyze Blinkit’s sales data to understand:
 ---
 
 ## 📸 Dashboard Preview
-
-![Blinkit Power BI Dashboard](./Screenshot%202025-10-31%20180949.png)
+<img width="1912" height="976" alt="Screenshot 2025-10-31 180949" src="https://github.com/user-attachments/assets/76c0952d-7bdd-4c8c-b7cf-d96493114819" />
 
 ---
 
